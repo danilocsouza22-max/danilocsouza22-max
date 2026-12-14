@@ -6,7 +6,7 @@
 <p align="center">
   Focused on backend applications, REST APIs and database-driven systems.
   <br>
-  📍 Recife, Pernambuco, Brazil
+  Recife, Pernambuco, Brazil
 </p>
 
 ---
