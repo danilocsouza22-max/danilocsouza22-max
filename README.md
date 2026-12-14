@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="banner.png" width="100%" alt="Danilo Souza - Computer Science"/>
+ <p align="center">
+  <img src="./banner.png" width="100%" alt="Danilo Souza - Computer Science"/>
 </p>
 
 <h1 align="center">Danilo Cavalcanti de Souza</h1>
@@ -57,7 +57,7 @@ Git · GitHub · Docker · Maven · Swagger / OpenAPI
 ### Connect With Me
 
 - LinkedIn: [Danilo Cavalcanti](https://www.linkedin.com/in/danilo-cavalcanti-de-souza-b1056b345/)
-- Email: danilocsouza@gmail.com
+- Email: danilocsouza22@gmail.com
 
 <p align="center">
   <i>Learning by building real projects and solving problems with code.</i>
