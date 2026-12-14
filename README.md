@@ -1,16 +1,10 @@
- <p align="center">
-  <img src="./banner.png" width="100%" alt="Danilo Souza - Computer Science"/>
-</p>
+\<p align="center">   \<img src="./banner.png" width="100%" alt="Danilo Souza - Computer Science"/> \</p>
 
-<h1 align="center">Danilo Cavalcanti de Souza</h1>
+\<h1 align="center">Danilo Cavalcanti de Souza\</h1>
 
-<h3 align="center">Computer Science Student | Backend Development</h3>
+\<h3 align="center">Computer Science Student | Backend Development\</h3>
 
-<p align="center">
-  Focused on backend applications, REST APIs and database-driven systems.
-  <br>
-  Recife, Pernambuco, Brazil
-</p>
+\<p align="center">   Focused on backend applications, REST APIs and database-driven systems.   \<br>   Recife, Pernambuco, Brazil \</p>
 
 ---
 
@@ -57,8 +51,8 @@ Git · GitHub · Docker · Maven · Swagger / OpenAPI
 ### Connect With Me
 
 - LinkedIn: [Danilo Cavalcanti](https://www.linkedin.com/in/danilo-cavalcanti-de-souza-b1056b345/)
-- Email: danilocsouza22@gmail.com
+- Email: [danilocsouza22@gmail.com](mailto\:danilocsouza22@gmail.com)
 
-<p align="center">
-  <i>Learning by building real projects and solving problems with code.</i>
-</p>
+\<p align="center">
+&#x20; \<i>Learning by building real projects and solving problems with code.\</i>
+\</p>
