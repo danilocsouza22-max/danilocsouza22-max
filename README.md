@@ -4,7 +4,9 @@
 <h3 align="center">Computer Science Student | Backend Development</h3>
 
 <p align="center">
-  Focused on building backend applications, REST APIs and database-driven systems.
+  Focused on backend applications, REST APIs and database-driven systems.
+  <br>
+  📍 Recife, Pernambuco, Brazil
 </p>
 
 ---
@@ -43,9 +45,11 @@ Git · GitHub · Docker · Maven · Swagger / OpenAPI
 ### Featured Projects
 
 - **Wallet API** — Backend application developed with Java and Spring Boot.
-- **University Library System** — Library management system developed in C.
-- **Digital Systems Project** — Digital logic design and circuit integration using CircuitVerse.
-- **Academic Software Projects** — Practical applications involving programming, requirements engineering and software development.
+- **University Library (C)** — Library management system developed in C.
+- **University Library (Python)** — Academic group project developed during my first semester.
+- **Digital Systems** — Digital logic design and circuit integration using CircuitVerse.
+- **Student Health App** — Academic project focused on student health.
+- **Other Software Projects** — Academic and personal projects involving programming and software development.
 
 ### Connect With Me
 
@@ -53,5 +57,5 @@ Git · GitHub · Docker · Maven · Swagger / OpenAPI
 - Email: danilocsouza@gmail.com
 
 <p align="center">
-  <i>Building, learning and improving through software development.</i>
+  <i>Learning by building real projects and solving problems with code.</i>
 </p>
